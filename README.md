@@ -1,4 +1,4 @@
-# Some bridge to get RFID TAG in tcp and convert to websocket
+# Some bridge to get RFID TAG in tcp and convert to websocket for IDcapt reader
 
 `npm install`
 and
